@@ -4,4 +4,4 @@ L'organisation de ce document est axée sur les pôles fonctionnels pour lesquel
 On s'attachera à décrire les workflows et les interactions et interdépendances entre les outils.
 
 
-Accueil - Billeterie / Contrôle d'accès
+[Accueil - Billeterie / Contrôle d'accès](https://github.com/bzbzh/ex_admin/wiki/Accueil---Billeterie---Contr%C3%B4le-d'acc%C3%A8s)
