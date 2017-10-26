@@ -8,7 +8,7 @@ Le prestataire a la possibilité de marquer certaines salles comme "priorité à
 Il peut dans certains cas proposer de déplacer un événement interne afin de répondre à une demande spécifique d'un client.
 
 La proposition de location est alors mailée à l'assistante de direction du Collège qui après validation créé la fiche client et réserve la salle sur Requea.
-A la même occasion elle active le droit pour le prestataire de modifier la fiche technique (afin de renseigner tout ce qui est spécifique à l'évènement et qui va intéresser principalement l'environnement de travail, les services généraux dont l'accueil, l'équipe audio visuel).
+A la même occasion elle active le droit pour le prestataire de modifier la fiche technique. Ce dernier rempli alors la fiche technique en fonction des demandes spécifiques du client et qui vont intéresser principalement l'environnement de travail, les services généraux dont l'accueil, l'équipe audio visuel pour réaliser la préparation de l'évènement.
 
 ![workflow location](https://s3.amazonaws.com/static.ohmforce.com/temp/workflow-location.png)
 
